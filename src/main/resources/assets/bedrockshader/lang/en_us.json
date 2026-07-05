@@ -1,0 +1,13 @@
+{
+  "itemGroup.bedrockshader": "Example Mod Tab",
+  "block.bedrockshader.example_block": "Example Block",
+  "item.bedrockshader.example_item": "Example Item",
+
+  "bedrockshader.configuration.title": "Example Mod Configs",
+  "bedrockshader.configuration.section.bedrockshader.common.toml": "Example Mod Configs",
+  "bedrockshader.configuration.section.bedrockshader.common.toml.title": "Example Mod Configs",
+  "bedrockshader.configuration.items": "Item List",
+  "bedrockshader.configuration.logDirtBlock": "Log Dirt Block",
+  "bedrockshader.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bedrockshader.configuration.magicNumber": "Magic Number"
+}
